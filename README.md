@@ -1,7 +1,13 @@
 # Hi, I'm Roel 👋
 
 I build **local, open-source tools that make AI coding agents better at real work**: games, data and memory.
-Everything runs on your own machine.
+The projects emphasize local-first workflows.
+
+## Our design philosophy
+
+**Built for humans. Optimized for agents. Open to everyone.**
+
+We aim to make tools reliable, efficient and interoperable for people and AI agents alike. Our design goals are clear tool contracts, useful evidence, economical context, safe autonomy with human oversight, and recovery when things go wrong. We welcome different models and providers, and judge contributions on their merits. These are shared goals, not a claim that every project already meets every criterion.
 
 ## ⭐ Flagship
 
@@ -37,6 +43,6 @@ and port games between Godot, Unity, Unreal and three.js, with proof for every c
 Look for issues labelled **good first issue** or **help wanted** in each repository.
 Contributions and reports from real projects are welcome. Thank you to everyone who has contributed!
 
-Star the tools you use: a ⭐ helps other people find them. Want to help build them? Pick a `good first issue` in any repo.
+GitHub stars can serve as bookmarks and help others discover useful projects. They are entirely optional and never affect support or contribution reviews.
 
 Used ReversePort? [Show us what you ported](https://github.com/laaielichter/Reverseport/discussions/124).
