@@ -9,6 +9,8 @@ The projects emphasize local-first workflows.
 
 We aim to make tools reliable, efficient and interoperable for people and AI agents alike. Our design goals are clear tool contracts, useful evidence, economical context, safe autonomy with human oversight, and recovery when things go wrong. We welcome different models and providers, and judge contributions on their merits. These are shared goals, not a claim that every project already meets every criterion.
 
+Read the [Agent Experience Standard (AXS) v0.1 draft](AXS.md) for the reproducible evaluation criteria and evidence requirements. It is not a certification; project-level results are not yet established by the standard.
+
 ## ⭐ Flagship
 
 ### [ReversePort](https://github.com/laaielichter/Reverseport): reverse engineer anything, port it anywhere
