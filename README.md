@@ -9,6 +9,8 @@ The projects emphasize local-first workflows.
 
 We aim to make tools reliable, efficient and interoperable for people and AI agents alike. Our design goals are clear tool contracts, useful evidence, economical context, safe autonomy with human oversight, and recovery when things go wrong. We welcome different models and providers, and judge contributions on their merits. These are shared goals, not a claim that every project already meets every criterion.
 
+Read the [Agent Experience Standard (AXS) v0.1 draft](AXS.md) for the reproducible evaluation criteria and evidence requirements. It is not a certification; project-level results are not yet established by the standard.
+
 ## ⭐ Flagship
 
 ### [ReversePort](https://github.com/laaielichter/Reverseport): reverse engineer anything, port it anywhere
@@ -25,6 +27,7 @@ and port games between Godot, Unity, Unreal and three.js, with proof for every c
 | Tool | Purpose | Stars |
 |---|---|---|
 | [**Godotwright**](https://github.com/laaielichter/Godotwright) | Checks the Godot 4 code your agent writes: offline API, review, headless checks, Godot 3 to 4 migration | [![GitHub stars](https://img.shields.io/github/stars/laaielichter/Godotwright?style=social)](https://github.com/laaielichter/Godotwright/stargazers) |
+| [**Godotwright Game Optimizer**](https://github.com/laaielichter/godotwright-gameoptimizer) | Audits Godot 4 games, proposes reversible fixes and compares repeated benchmarks; use the [evidence-driven workflow](https://github.com/laaielichter/godotwright-gameoptimizer#the-loop) | — |
 | [**Threesmith**](https://github.com/laaielichter/Threesmith) | The same for three.js: version-pinned review, headless page checks, 3D models from code | [![GitHub stars](https://img.shields.io/github/stars/laaielichter/Threesmith?style=social)](https://github.com/laaielichter/Threesmith/stargazers) |
 
 ## 🧰 Sister tools for every agent
