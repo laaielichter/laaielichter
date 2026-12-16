@@ -1,6 +1,6 @@
 # Hi, I'm Roel 👋
 
-I build **local, open-source tools that make AI coding agents better at real work**: games, data and memory.
+I build **local, open-source tools for humans, builders and AI agents**: software, games, data, memory and evidence-led innovation.
 The projects emphasize local-first workflows.
 
 ## Our design philosophy
@@ -31,6 +31,7 @@ and port games between Godot, Unity, Unreal and three.js, with proof for every c
 
 | Tool | Purpose | Stars |
 |---|---|---|
+| [**HalluciForge**](https://github.com/laaielichter/HalluciForge) | In development: a domain-independent engine for turning speculative AI ideas into testable, evidence-led innovation for humans, builders and agents | MIT · In development |
 | [**AgentHaven**](https://github.com/laaielichter/AgentHaven) | One local work board and MCP server for agents from every vendor, so they do not overwrite each other's work | [![GitHub stars](https://img.shields.io/github/stars/laaielichter/AgentHaven?style=social)](https://github.com/laaielichter/AgentHaven/stargazers) |
 | [**Stashpad**](https://github.com/laaielichter/Stashpad) | Memory you can read and trust: Markdown notes with sources and a review queue | [![GitHub stars](https://img.shields.io/github/stars/laaielichter/Stashpad?style=social)](https://github.com/laaielichter/Stashpad/stargazers) |
 | [**agentdisk**](https://github.com/laaielichter/Agentdisk) | Find and safely clean the worktrees, caches and `node_modules` agents leave behind | [![GitHub stars](https://img.shields.io/github/stars/laaielichter/Agentdisk?style=social)](https://github.com/laaielichter/Agentdisk/stargazers) |
